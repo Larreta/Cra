@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regla de Cramer animada</title><link rel="stylesheet" href="estilos.css">
+</head>
+<body><main>
+<p class="etiqueta">ÁLGEBRA LINEAL · LABORATORIO VISUAL</p>
+<h1>Regla de Cramer</h1>
+<p>Resuelve un sistema de dos ecuaciones mediante determinantes.</p>
+<div class="sistema">x + y = 5<br>2x − y = 1</div>
+<div class="controles"><button id="animar">▶ Animar todo</button><button id="siguiente">Siguiente paso →</button><button id="reiniciar">↺ Reiniciar</button><label>Velocidad <select id="velocidad"><option value="1.5">Lenta</option><option value="1" selected>Normal</option><option value="0.5">Rápida</option></select></label></div>
+<p id="estado" role="status" aria-live="polite">Pulsa «Animar todo» o avanza con «Siguiente paso».</p>
+<section class="banda"><div><h2>Términos independientes</h2><p>Este vector reemplaza una columna cada vez.</p></div><div id="b" class="vector"><span>5</span><span>1</span></div></section>
+<div class="paneles">
+<section id="panelA"><h2>1. Matriz original A</h2><p>Coeficientes de x e y.</p><div id="A" class="matriz"></div><div id="cuentaA" class="cuenta"></div></section>
+<section id="panelX"><h2>2. Matriz Aₓ</h2><p>Sustituimos la columna de x por b.</p><div id="X" class="matriz"></div><div id="cuentaX" class="cuenta"></div></section>
+<section id="panelY"><h2>3. Matriz Aᵧ</h2><p>Sustituimos la columna de y por b.</p><div id="Y" class="matriz"></div><div id="cuentaY" class="cuenta"></div></section>
+</div>
+<section id="solucion"><h2>4. Solución del sistema</h2><div id="respuesta">Primero calcularemos Δ, Δₓ y Δᵧ.</div><p id="verificacion"></p></section>
+<p class="nota">Cramer utiliza determinantes para resolver sistemas. Si Δ = det(A) ≠ 0, entonces x = Δₓ / Δ e y = Δᵧ / Δ.</p>
+</main><script src="script.js"></script></body></html>
